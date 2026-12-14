@@ -1,0 +1,18 @@
+node_modules/
+dist/
+
+# SQLite databases (dev, e2e) and WAL files
+server/data/
+
+# Local environment files
+.env
+.env.local
+*.local
+
+# Test artifacts
+test-results/
+playwright-report/
+coverage/
+
+*.log
+.DS_Store
